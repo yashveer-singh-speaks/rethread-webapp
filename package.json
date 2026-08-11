@@ -2,10 +2,8 @@
   "name": "rethread-webapp",
   "version": "1.0.0",
   "description": "Re Thread - Circular Fashion Platform powered by NVIDIA Nemotron VL AI",
-  "main": "server.js",
   "scripts": {
     "build": "node build.js",
-    "start": "node server.js",
     "dev": "node server.js"
   },
   "keywords": [
