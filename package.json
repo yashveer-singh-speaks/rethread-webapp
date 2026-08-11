@@ -1,0 +1,25 @@
+{
+  "name": "rethread-webapp",
+  "version": "1.0.0",
+  "description": "Re Thread - Circular Fashion Platform powered by NVIDIA Nemotron VL AI",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "circular-fashion",
+    "rethread",
+    "nvidia-ai",
+    "upcycling",
+    "recycling",
+    "sustainable-fashion"
+  ],
+  "author": "Yashveer Singh",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1"
+  }
+}
