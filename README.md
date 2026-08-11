@@ -2,7 +2,7 @@
 
 **Re Thread** is a modern circular fashion web application designed to extend the lifespan of clothing through AI-powered garment scanning, local trading, custom upcycling with local fashion designers, and sustainable textile recycling.
 
-![Re Thread Banner](public_html/assets/images/black_leather_jacket.jpg)
+![Re Thread Banner](public/assets/images/black_leather_jacket.jpg)
 
 ---
 

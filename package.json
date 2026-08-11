@@ -3,7 +3,6 @@
   "version": "1.0.0",
   "description": "Re Thread - Circular Fashion Platform powered by NVIDIA Nemotron VL AI",
   "scripts": {
-    "build": "node build.js",
     "dev": "node server.js"
   },
   "keywords": [
